@@ -1,0 +1,40 @@
+name: blue_horizon
+description: "BlueHorizon — maritime emergency monitoring for small-scale fishermen."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  # Pinned for Flutter 3.24: 6.2+/7.x Android builds read `flutter.compileSdkVersion`.
+  connectivity_plus: 6.1.5
+  dio: ^5.11.1
+  equatable: ^2.1.0
+  # Pinned for Flutter 3.24: 0.70+ uses Color.withValues (Flutter 3.27).
+  fl_chart: 0.69.2
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.2
+  geolocator: 13.0.2
+  # Pinned for Flutter 3.24: 4.6.2 needs the newer Flutter Gradle extension; 5.x uses Color.toARGB32().
+  geolocator_android: 4.6.1
+  get_it: ^9.3.0
+  go_router: ^15.1.2
+  intl: ^0.20.2
+  # Pinned for Flutter 3.24: 0.23+ uses Color.toARGB32() (Flutter 3.27) and compileSdk 36.
+  maplibre_gl: 0.22.0
+  mqtt_client: ^10.5.1
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  bloc_test: ^10.0.1
+  mocktail: ^1.0.5
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
